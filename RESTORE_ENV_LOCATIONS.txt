@@ -1,8 +1,11 @@
 ﻿Repository: PCP-CLASS
 Source folder: E:\My projects\PCP CLASS
-Date: 2026-11-20 21:17:54
+Date: 2026-11-20 21:42:54
 
 Environment and credential files (restore to this exact repository-relative path):
 
+- .venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem
+- Boto3/.venv/Lib/site-packages/botocore/cacert.pem
+- Boto3/.venv/Lib/site-packages/pip/_vendor/certifi/cacert.pem
 
-Each path is relative to this repository root. Do not rename it unless an application's setup instructions require a copy.
+Each path is relative to this repository root.
